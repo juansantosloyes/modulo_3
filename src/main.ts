@@ -1,3 +1,3 @@
-import "./style.css";
+import { run } from "./runner";
 
-console.log("Hello Typescript!");
+run();
